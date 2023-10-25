@@ -7,18 +7,19 @@ Its main purpose is consistently throwing balls, allowing people to practice ski
 |SL|QUESTIONS|ANSWERS|OBJECTIVES\CONSTRAINS\FUNCTIONS|
 |--|---------|-------|-------------------------------|
 |1|Is it portable or fixed |it is portable and can be moved easily |Objective|
-|2|what could be the cost|<10|constraints|
-|1|is it user friendly |yes |Objective|
-|1|which all sizes of ball can be used in the machine |2.57–2.70 inches |constraints|
-|1|how much balls must the machine launch per minute |10| Constraints |
-|1|what will be size of the machine|33in|constraints|
-|1|does it have speed control|yes|function|
-|1|what is the maximum and minimum speed||Objective|
-|1|should the machine be semiautomatic or manual|it is portable and can be moved easily|Objective|
-|1|how much does the machine weight|it is portable and can be moved easily|Objective|
-|1|What is the storage capacity|it is portable and can be moved easily|Objective|
-|1|what is the response time|it is portable and can be moved easily|Objective|
-|1|does the machine spin the ball|it is portable and can be moved easily|Objective|
-|1|does it have screentouch/ buttons|it is portable and can be moved easily|Objective|
-|1|what is the time to deliver the machine|it is portable and can be moved easily|Objective|
-|1|does it have voice commmand|it is portable and can be moved easily|Objective|
+|2|what could be the cost|<10|constraint|
+|3|is it user friendly |yes |Objective|
+|4|which all sizes of ball can be used in the machine |2.57–2.70 inches |constraint|
+|5|how much balls must the machine launch per minute |10| Constraint |
+|6|what will be size of the machine|33in|constraint|
+|7|does it have speed control |yes |function|
+|8|what is the maximum and minimum speed|40kmph to 50kmph|constraints|
+|9|should the machine be semiautomatic or manual |it should be semiautomatic |Objective|
+|10|how much does the machine weight| approximatively 30kgs|constraint|
+|11|What is the storage capacity|5 balls| constraints|
+|12|what is the response time|5 to 10 seconds| constraint |
+|13|does the machine spin the ball|yes|function|
+|14|does it have screentouch/ buttons|yes|function|
+|15|what is the time to deliver the machine|2 months|constraint|
+|16|does it have voice commmand|yes|function|
+|
