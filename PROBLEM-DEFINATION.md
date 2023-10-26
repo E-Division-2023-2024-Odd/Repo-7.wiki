@@ -64,9 +64,12 @@ The storage capacity of the launcher must be 5 balls. The time to deliver the ba
 |2|hold and release|
 |3|screen touch or buttons|
 |4|voice command|
+|5|direction control|
+|6|time and frequency|
 ## Problem definition version 1.3
 Design a semiautomatic, user friendly ball launcher machine that can be used for multipurpose within the budget. the machine can be portable and can shoot different sizes of balls and speed can be controlled. Speed should be around 40kmph to 50kmph and the machine should weigh lesser than 10kg.
 The storage capacity of the launcher must be 5 balls. The time to deliver the ball launcher is 2 months.
 
  The machine should be able to spin the ball and should have voice command as a feature.
-machine should also hold and release the ball and should have feature of touch screen\buttons  
+machine should also hold and release the ball and should have feature of touch screen\buttons. 
+The machine should have direction control and should be able to control time and frequency
