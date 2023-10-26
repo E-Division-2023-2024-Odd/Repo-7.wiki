@@ -41,7 +41,7 @@ Its main purpose is consistently throwing balls, allowing people to practice ski
 |3|machine should be semiautomatic|
 |4|machine should be budget friendly|
 ## Problem definition version 1.1
- Design a semiautomatic, user-friendly ball launching machine which can used for multipurpose within the budget. the machine can be portable and can shoot different sizes of balls and speed can be controlled 
+ Design a semiautomatic, user-friendly ball launching machine which can be used for multipurpose within the budget. the machine can be portable and can shoot different sizes of balls and speed can be controlled 
 #  1.4 Identify constraints
       Table 4: Identified Constraints
 |SLNO|Constraints|
@@ -61,9 +61,12 @@ The storage capacity of the launcher must be 5 balls. The time to deliver the ba
 |SLNO|Functions|
 |----|---------|
 |1|spinning of ball|
-|2|speed control|
+|2|hold and release|
 |3|screen touch or buttons|
 |4|voice command|
 ## Problem definition version 1.3
-Design a semiautomatic ball launcher machine which should be able to spin the ball and should have voice command as a feature
-machine should also contain speed control and touch screen\buttons  
+Design a semiautomatic, user friendly ball launcher machine that can be used for multipurpose within the budget. the machine can be portable and can shoot different sizes of balls and speed can be controlled. Speed should be around 40kmph to 50kmph and the machine should weigh lesser than 10kg.
+The storage capacity of the launcher must be 5 balls. The time to deliver the ball launcher is 2 months.
+
+ The machine should be able to spin the ball and should have voice command as a feature.
+machine should also hold and release the ball and should have feature of touch screen\buttons  
