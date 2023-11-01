@@ -46,9 +46,10 @@
 ![WhatsApp Image 2023-10-29 at 13 04 47_08f7ca70](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/09e13534-d83d-40b1-b4d9-0f749284bf83)
 
 ## 2.64 Concept 4
-![WhatsApp Image 2023-10-29 at 11 17 39_4a23cd4c](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/d939a3f6-2df0-4906-aa90-105c0f4e4c62)
+![WhatsApp Image 2023-10-29 at 11 21 03_c4ac20dc](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/e97e0370-7763-442e-878b-a5e7df948a57)
 
 ## 2.65 Concept 5
-![WhatsApp Image 2023-10-29 at 11 21 03_c4ac20dc](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/e97e0370-7763-442e-878b-a5e7df948a57)
+![WhatsApp Image 2023-10-29 at 11 17 39_4a23cd4c](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/d939a3f6-2df0-4906-aa90-105c0f4e4c62)
+
 
 
