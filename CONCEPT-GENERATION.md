@@ -31,5 +31,21 @@
 |6|Launching indicator|LED indicators for launch angle and power ![image](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/20e140c8-398d-4ad0-9c92-6260ae775d0d)|LCD screen for displaying settings and feedback ![image](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/c38e8956-4f38-4b34-a76a-93831544319f)| phone app with real-time launch data ![image](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/97b64992-69b0-4083-88b3-3f76fa0dfec0)|
 |7|ball launch controller|Tactile buttons for manual adjustments ![image](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/1fd26f37-d518-41cc-ba3b-e79227c9a896)|Touch-sensitive capacitive buttons ![image](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/c6641384-7663-484b-80e8-183c7b0f2c92)|Voice-activated buttons for hands-free control ![image](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/a2e021c0-4ed5-4b9a-b505-6c63ca60bead)
 
+# 2.6 Concept generation
+## 2.61 Concept 1
+![WhatsApp Image 2023-10-30 at 15 48 58_74aa396f](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/1e53a29e-b91a-4b55-b911-27f0134ddabb)
+
+## 2.62 Concept 2
+
+
+
+## 2.63 Concept 3
+![WhatsApp Image 2023-10-29 at 13 04 47_08f7ca70](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/09e13534-d83d-40b1-b4d9-0f749284bf83)
+
+## 2.64 Concept 4
+![WhatsApp Image 2023-10-29 at 11 17 39_4a23cd4c](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/d939a3f6-2df0-4906-aa90-105c0f4e4c62)
+
+## 2.65 Concept 5
+![WhatsApp Image 2023-10-29 at 11 21 03_c4ac20dc](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/e97e0370-7763-442e-878b-a5e7df948a57)
 
 
