@@ -14,6 +14,7 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147704243/cdc17763-51d5-4502-bde0-563110604e49)
 
 # 2.3 Functional clustering
+![WhatsApp Image 2023-11-01 at 22 07 32_370fe043](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/776c1c36-0dcf-41ee-80f8-d11869818840)
 
 
 # 2.4 Sub system identified
@@ -37,6 +38,7 @@
 ![WhatsApp Image 2023-10-30 at 15 48 58_74aa396f](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/1e53a29e-b91a-4b55-b911-27f0134ddabb)
 
 ## 2.62 Concept 2
+![WhatsApp Image 2023-11-01 at 21 29 25_e83bf082](https://github.com/E-Division-2023-2024-Odd/Repo-7/assets/147519471/8fa33f5a-f1df-42bf-bc67-5223bb0eb659)
 
 
 
